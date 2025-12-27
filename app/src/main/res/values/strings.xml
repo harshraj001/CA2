@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">CA2</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="login">Login</string>
+    <string name="incorrect_credentials">Incorrect Credentials</string>
+    <string name="correct_credentials">Correct Credentials</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="welcome_with_email">Welcome %1$s</string>
+    <string name="logout">Logout</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="account_created">Account created</string>
+    <string name="back_to_login">Back to Login</string>
 </resources>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">सीए दो</string>
+    <string name="email">ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="remember_me">मुझे याद रखें</string>
+    <string name="login">लॉग इन</string>
+    <string name="incorrect_credentials">गलत प्रमाण-पत्र</string>
+    <string name="correct_credentials">सही प्रमाण-पत्र</string>
+    <string name="please_fill_all_fields">कृपया सभी फ़ील्ड भरें</string>
+    <string name="welcome_with_email">%1$s, आपका स्वागत है</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="dont_have_account">खाता नहीं है?</string>
+    <string name="sign_up">साइन अप</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="passwords_do_not_match">पासवर्ड मेल नहीं खाते</string>
+    <string name="account_created">खाता बन गया</string>
+    <string name="back_to_login">लॉगिन पर वापस जाएँ</string>
+</resources>
+
